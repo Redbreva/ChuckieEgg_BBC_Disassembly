@@ -1,0 +1,28 @@
+{
+  "upstream_repo": "https://github.com/mungre/chuckie",
+  "original_source_url": "http://www.bbcmicro.co.uk/game.php?id=25",
+  "sources": {
+    "UPSTREAM_README.md": {
+      "bytes": 2725,
+      "sha256": "63caf2163a763595112d276d943b31a601181d79340c032598a58bcdab1dcd04"
+    },
+    "chuckie.basm": {
+      "bytes": 68975,
+      "sha256": "3a5bd28340d2ce76cecc8b408edcf7f77ee87b0148f2e737c3135448f9336017"
+    },
+    "main.basm": {
+      "bytes": 2512,
+      "sha256": "e760b2bbeffb8283bd29943c15cf158f35e2cb8ad22edd724959f2940b671901"
+    },
+    "scenes.basm": {
+      "bytes": 6560,
+      "sha256": "ee296933a4ed7a1a1210509d3a530b9ac2477f41b20e4960b769f3b77b2ebbf7"
+    },
+    "sprites.basm": {
+      "bytes": 24615,
+      "sha256": "06541d45a95afc3f944d1606f55b063d55b909ec087d4593e7e4f2e9d3d157a5"
+    }
+  },
+  "exported_sprites": 54,
+  "exported_scenarios": 8
+}

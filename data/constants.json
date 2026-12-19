@@ -1,0 +1,179 @@
+{
+  "game_title": "Chuckie Egg",
+  "publisher": "A&F Software",
+  "original_author": "Nigel Alderton (ZX Spectrum)",
+  "bbc_author": "Doug Anderson (BBC Micro)",
+  "year": 1983,
+  "screen_mode": 2,
+  "screen_width_pixels": 160,
+  "screen_height_pixels": 256,
+  "board_width_cells": 20,
+  "board_height_cells": 25,
+  "cell_size_pixels": 8,
+  "tick_interval_centiseconds": 3,
+  "approx_tick_hz": 33.33,
+  "initial_lives": 5,
+  "max_players": 4,
+  "extra_life_interval_points": 10000,
+  "harry": {
+    "spawn_x": 60,
+    "spawn_y": 32,
+    "spawn_board_x": 7,
+    "spawn_board_y": 2,
+    "death_floor_y": 16,
+    "states": {
+      "0": "on_wall",
+      "1": "on_ladder",
+      "2": "in_jump",
+      "3": "falling",
+      "4": "on_lift"
+    }
+  },
+  "lift": {
+    "initial_y1": 8,
+    "initial_y2": 90,
+    "step_y": 2,
+    "wrap_top_y": 224,
+    "wrap_reset_y": 6
+  },
+  "duck": {
+    "cage_sprite_x": 0,
+    "cage_sprite_y": 220,
+    "spawn_x": 4,
+    "spawn_y": 204,
+    "released_from_round": 1
+  },
+  "rounds": [
+    {
+      "round": 0,
+      "levels": "1-8",
+      "duck_loose": false,
+      "chicken_count_rule": "scenario_base",
+      "chicken_speed": 8
+    },
+    {
+      "round": 1,
+      "levels": "9-16",
+      "duck_loose": true,
+      "chicken_count_rule": "zero",
+      "chicken_speed": 8
+    },
+    {
+      "round": 2,
+      "levels": "17-24",
+      "duck_loose": true,
+      "chicken_count_rule": "scenario_base",
+      "chicken_speed": 8
+    },
+    {
+      "round": 3,
+      "levels": "25-32",
+      "duck_loose": true,
+      "chicken_count_rule": "always_5",
+      "chicken_speed": 8
+    },
+    {
+      "round": 4,
+      "levels": "33+",
+      "duck_loose": true,
+      "chicken_count_rule": "always_5",
+      "chicken_speed": 5
+    }
+  ],
+  "scoring": {
+    "egg_formula": "min(10, (level_index // 4) + 1) * 100",
+    "grain_points": 50,
+    "grain_clock_stop_ticks": 20,
+    "initial_bonus_formula": "min(9, level_index + 1) * 1000",
+    "bonus_tick_points": 10
+  },
+  "hitboxes": {
+    "chicken_vs_harry": {
+      "dx_max": 5,
+      "dy_min": -13,
+      "dy_max": 15
+    },
+    "duck_vs_harry": {
+      "duck_x_offset": 4,
+      "duck_y_offset": -5,
+      "dx_max": 5,
+      "dy_min": -13,
+      "dy_max": 15
+    }
+  },
+  "default_high_scores": [
+    {
+      "score": 1000,
+      "name": "A&F"
+    },
+    {
+      "score": 1000,
+      "name": "A&F"
+    },
+    {
+      "score": 1000,
+      "name": "A&F"
+    },
+    {
+      "score": 1000,
+      "name": "A&F"
+    },
+    {
+      "score": 1000,
+      "name": "A&F"
+    },
+    {
+      "score": 1000,
+      "name": "A&F"
+    },
+    {
+      "score": 1000,
+      "name": "A&F"
+    },
+    {
+      "score": 1000,
+      "name": "A&F"
+    },
+    {
+      "score": 1000,
+      "name": "A&F"
+    },
+    {
+      "score": 1000,
+      "name": "A&F"
+    }
+  ],
+  "key_press_bits": {
+    "right": 1,
+    "left": 2,
+    "down": 4,
+    "up": 8,
+    "jump": 16,
+    "quit_esc_h": 128
+  },
+  "chicken_directions": {
+    "left": 1,
+    "right": 2,
+    "up": 4,
+    "down": 8
+  },
+  "chicken_states": {
+    "0": "plumb_on_cell_choose_dir",
+    "1": "mid_move",
+    "2": "going_down_for_grain",
+    "4": "consuming_grain",
+    "8": "coming_up",
+    "16": "finishing"
+  },
+  "memory_map": {
+    "zero_page_state": "&0000-&007F",
+    "zero_page_scratch": "&0080-&008F",
+    "chicken_arrays": "&0400-&0422",
+    "highscore_table": "&0430-&04CF",
+    "player_state_blocks": "&0500-&05FF (4 x 64 bytes)",
+    "board_array": "&0600-&07F3 (20 x 25 = 500 bytes)",
+    "code_relocated": "&0900-&10FF (copied from &3000-&37FF)",
+    "code_and_data": "&1100-&2FFF",
+    "screen_ram_mode2": "&3000-&7FFF (20 KB)"
+  }
+}

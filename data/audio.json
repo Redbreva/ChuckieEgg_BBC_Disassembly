@@ -1,0 +1,209 @@
+{
+  "envelopes": [
+    {
+      "label": "envelope1",
+      "raw_bytes": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        126,
+        206,
+        0,
+        0,
+        100,
+        0
+      ],
+      "envelope_number": 1,
+      "step_length_cs": 1,
+      "pitch_deltas": [
+        0,
+        0,
+        0
+      ],
+      "pitch_steps": [
+        0,
+        0,
+        0
+      ],
+      "attack_rate": 126,
+      "decay_rate": -50,
+      "sustain_rate": 0,
+      "release_rate": 0,
+      "attack_target": 100,
+      "decay_target": 0
+    },
+    {
+      "label": "envelope2",
+      "raw_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        126,
+        254,
+        0,
+        251,
+        126,
+        100
+      ],
+      "envelope_number": 2,
+      "step_length_cs": 1,
+      "pitch_deltas": [
+        0,
+        0,
+        0
+      ],
+      "pitch_steps": [
+        0,
+        0,
+        0
+      ],
+      "attack_rate": 126,
+      "decay_rate": -2,
+      "sustain_rate": 0,
+      "release_rate": -5,
+      "attack_target": 126,
+      "decay_target": 100
+    },
+    {
+      "label": "envelope3",
+      "raw_bytes": [
+        3,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        50,
+        0,
+        0,
+        231,
+        100,
+        0
+      ],
+      "envelope_number": 3,
+      "step_length_cs": 1,
+      "pitch_deltas": [
+        0,
+        0,
+        0
+      ],
+      "pitch_steps": [
+        0,
+        0,
+        0
+      ],
+      "attack_rate": 50,
+      "decay_rate": 0,
+      "sustain_rate": 0,
+      "release_rate": -25,
+      "attack_target": 100,
+      "decay_target": 0
+    }
+  ],
+  "sound_templates": {
+    "sound1_motion": {
+      "channel": 19,
+      "amplitude_or_env": 1,
+      "duration": 1,
+      "note": "step=0x64, ladder=0x96, jump=0x96+2*vy / 0xBE-2*vy, fall=0x6E-2*vy"
+    },
+    "sound2_tune": {
+      "channel": 3,
+      "amplitude_or_env": 2,
+      "note": "used by play_tune for dead_tune"
+    },
+    "sound3_pickup": {
+      "channel": 16,
+      "amplitude_or_env": 3,
+      "duration": 4,
+      "note": "egg pitch=0x06, grain pitch=0x05"
+    },
+    "sound4_bonus_tick": {
+      "channel": 16,
+      "amplitude_or_env": 1,
+      "pitch": 4,
+      "duration": 1
+    }
+  },
+  "dead_tune": {
+    "note_count": 16,
+    "notes": [
+      {
+        "pitch": 33,
+        "duration_cs_x5": 4
+      },
+      {
+        "pitch": 41,
+        "duration_cs_x5": 2
+      },
+      {
+        "pitch": 33,
+        "duration_cs_x5": 4
+      },
+      {
+        "pitch": 25,
+        "duration_cs_x5": 2
+      },
+      {
+        "pitch": 21,
+        "duration_cs_x5": 4
+      },
+      {
+        "pitch": 5,
+        "duration_cs_x5": 2
+      },
+      {
+        "pitch": 13,
+        "duration_cs_x5": 4
+      },
+      {
+        "pitch": 1,
+        "duration_cs_x5": 2
+      },
+      {
+        "pitch": 5,
+        "duration_cs_x5": 12
+      },
+      {
+        "pitch": 5,
+        "duration_cs_x5": 1
+      },
+      {
+        "pitch": 13,
+        "duration_cs_x5": 1
+      },
+      {
+        "pitch": 21,
+        "duration_cs_x5": 1
+      },
+      {
+        "pitch": 25,
+        "duration_cs_x5": 1
+      },
+      {
+        "pitch": 33,
+        "duration_cs_x5": 1
+      },
+      {
+        "pitch": 49,
+        "duration_cs_x5": 1
+      },
+      {
+        "pitch": 53,
+        "duration_cs_x5": 1
+      }
+    ]
+  }
+}
